@@ -4,21 +4,21 @@
 
 ## Summary -  
 
-Determining the optimal programming language for developing the checkers game app that synchronizes seamlessly with the chosen development framework and aligns with the team's skills. Choosing a development framework that supports rapid development and can cater to Android devices utilizing JavaScript. 
+* Determining the optimal programming language for developing the checkers game app that synchronizes seamlessly with the chosen development framework and aligns with the team's skills. Choosing a development framework that supports rapid development and can cater to Android devices utilizing JavaScript. 
 
 ### Issue: 
 
 Need for a development framework that: 
 
-The chosen platform must provide robust support for JavaScript to leverage its vast library ecosystem and community support. 
+-The chosen platform must provide robust support for JavaScript to leverage its vast library ecosystem and community support. 
 
-It is imperative that the platform is suitable for mobile app development, ensuring that features and functionality are optimized for mobile use. 
+-It is imperative that the platform is suitable for mobile app development, ensuring that features and functionality are optimized for mobile use. 
 
-The platform should support seamless deployment to Android devices, ensuring that the application can be effectively utilized by the target user base without issues related to compatibility or performance. 
+-The platform should support seamless deployment to Android devices, ensuring that the application can be effectively utilized by the target user base without issues related to compatibility or performance. 
 
-Streamlining the development lifecycle is crucial to ensure that the team can work efficiently and iteratively, thereby facilitating timely project completion and agile adaptation to changes. 
+-Streamlining the development lifecycle is crucial to ensure that the team can work efficiently and iteratively, thereby facilitating timely project completion and agile adaptation to changes. 
 
-Facilitating easy testing and debugging is essential to ensure the application is robust, user-friendly, and provides a seamless user experience by swiftly identifying and resolving any issues or bugs. 
+-Facilitating easy testing and debugging is essential to ensure the application is robust, user-friendly, and provides a seamless user experience by swiftly identifying and resolving any issues or bugs. 
 
 ### Decision: 
 
