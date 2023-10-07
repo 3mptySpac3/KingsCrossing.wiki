@@ -24,7 +24,7 @@ Within your group, discuss the following architectural decisions (AD):
 
 ### Summary 
 
-Retail company wants to create an app that allows customers to browse and purchase products, view order history, track deliveries, and participate in a loyalty program. 
+> Retail company wants to create an app that allows customers to browse and purchase products, view order history, track deliveries, and participate in a loyalty program. 
 
 #### App Type 
 
@@ -54,13 +54,13 @@ We chose a combination of SQLite for local storage on the device and MongoDB for
 
  
 
-Scenario 2 
+## Scenario 2 
 
  
 
 ### Summary 
 
-The development team is tasked with creating a cross-platform social networking mobile app for a university, enabling students and professors to interact, share academic information, and manage schedules. The app must ensure data privacy, support offline use, optimize for various devices, and provide secure login through Active Directory integration while also featuring accessibility options and push notifications. Ensuring a user-friendly experience, data synchronization, and adherence to data protection regulations are paramount. 
+> The development team is tasked with creating a cross-platform social networking mobile app for a university, enabling students and professors to interact, share academic information, and manage schedules. The app must ensure data privacy, support offline use, optimize for various devices, and provide secure login through Active Directory integration while also featuring accessibility options and push notifications. Ensuring a user-friendly experience, data synchronization, and adherence to data protection regulations are paramount. 
 
 #### Native/Web/Hybrid App 
 
@@ -90,11 +90,11 @@ Given the importance of offline capabilities (Requirement 2) and handling sensit
 
  
 
-Scenario 3 
+## Scenario 3 
 
 ### Summary 
 
- Our client is a local restaurant who do delivery and pickups. They want an app capable of saving user relevant information.  
+ > Our client is a local restaurant who do delivery and pickups. They want an app capable of saving user relevant information.  
 
 #### Native, Web, or Hybrid App 
 
@@ -136,11 +136,11 @@ For data storage, we decided on a combination of local SQLite databases for clie
 
  
 
-Scenario 4 
+## Scenario 4 
 
 ### Summary 
 
-The team is tasked with developing a mobile app for a transportation company, enabling secure ride bookings, real-time tracking, and payment processing. Ensuring accurate and continuous geolocation services, secure transactions, and data protection is crucial due to the sensitive nature of user and payment information involved. Therefore, strategic technological and architectural decisions are paramount to create a seamless, secure, and efficient user experience for both drivers and passengers. 
+> The team is tasked with developing a mobile app for a transportation company, enabling secure ride bookings, real-time tracking, and payment processing. Ensuring accurate and continuous geolocation services, secure transactions, and data protection is crucial due to the sensitive nature of user and payment information involved. Therefore, strategic technological and architectural decisions are paramount to create a seamless, secure, and efficient user experience for both drivers and passengers. 
 
 #### Native/Web/Hybrid App 
 
