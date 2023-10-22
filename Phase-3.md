@@ -1,0 +1,8 @@
+![1](https://github.com/3mptySpac3/KingsCrossing/assets/101234119/a3ecd7a3-f671-4773-8bbf-e30061f912dd)
+![2](https://github.com/3mptySpac3/KingsCrossing/assets/101234119/999ffbe7-68d1-483a-9012-393a79f4816b)
+![3](https://github.com/3mptySpac3/KingsCrossing/assets/101234119/508662dc-9f16-4ab3-9e9d-6522667350f8)
+![4](https://github.com/3mptySpac3/KingsCrossing/assets/101234119/a1404bc2-e348-4d78-b67d-f2c43df3a889)
+![5](https://github.com/3mptySpac3/KingsCrossing/assets/101234119/9d10ad75-05a5-43da-aa2c-cb38a9d66f05)
+![6](https://github.com/3mptySpac3/KingsCrossing/assets/101234119/65180edd-48d1-4ec3-9195-4c6a03db2d15)
+![7](https://github.com/3mptySpac3/KingsCrossing/assets/101234119/2a10650b-ad18-4b59-81c7-4d7db4617024)
+![8](https://github.com/3mptySpac3/KingsCrossing/assets/101234119/3f66ea66-b05b-4b71-a242-edd63c740d53)
