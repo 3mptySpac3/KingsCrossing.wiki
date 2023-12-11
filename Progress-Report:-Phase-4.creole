@@ -1,0 +1,29 @@
+Progress Report: Kings Crossing
+Team Name: 3BY Date: 10/12/23
+Team Members: Curtis Narong (Tyger), Ifechukwu 
+Idemili (Anthony), Jean-Pierre Nde-Forgwang (JP), 
+Valentine Jingwa
+Reporting Period: Phase 4
+Phase 1 – Visionary Planning and Cohesive Team Blueprint
+🌟Key Achievements and Milestones
+What were the significant breakthroughs during this phase?
+▫ Manage to complete the assignment swiftly
+🚧Encountered Hurdles and Resolution Tactics
+What unexpected events or challenges popped up? What strategies were employed to tackle them?
+▫ To acknowledge everyone input was a challenge. Some had different take on how to implement 
+the page design. In the end found valuable to give the task of organising the broken down idea 
+to one individual
+💼Team Power Plays
+Which areas did each team dynamo excel in during this phase?
+▫ 3BY investigated worked on creating appropriate game logic into the checkers game, we 
+accomplished the single player functionality and score tracking functionality, as well as 
+implementing music playing.
+🚀Squad's Upcoming Ambitions
+What are the bold moves and goals for the entire crew in the next chapter?
+▫ There are a bunch of features we still want to implement, I feel our vision at the strt was way 
+too big for the amount of time we had. We definitely want to keep working farther on this
+project and hopefully publish a refined version. 
+🌱Team Roadmaps and Aspirations
+What individual journeys and tasks are chalked out for the next phase?
+▫ We want to continue to build and learn some more, because there is never enough you can 
+learn.
